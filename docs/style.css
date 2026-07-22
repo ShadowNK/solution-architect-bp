@@ -1,0 +1,226 @@
+@page {
+  size: A4;
+  margin: 2.5cm 2cm 2.5cm 2cm;
+  @top-center {
+    content: "Arquitectura de Solución — Banca por Internet BP";
+    font-size: 9pt;
+    color: #666;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-size: 9pt;
+    color: #666;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+@page :first {
+  @top-center { content: none; }
+  @bottom-center { content: none; }
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.6;
+  color: #1a1a1a;
+  max-width: 100%;
+}
+
+h1 {
+  font-size: 22pt;
+  color: #0d47a1;
+  border-bottom: 3px solid #0d47a1;
+  padding-bottom: 8px;
+  margin-top: 40px;
+  page-break-before: always;
+}
+
+h1:first-of-type {
+  page-break-before: avoid;
+  font-size: 28pt;
+  text-align: center;
+  border-bottom: none;
+  margin-top: 120px;
+}
+
+h2 {
+  font-size: 16pt;
+  color: #1565c0;
+  border-bottom: 1.5px solid #bbdefb;
+  padding-bottom: 4px;
+  margin-top: 28px;
+}
+
+h3 {
+  font-size: 13pt;
+  color: #1976d2;
+  margin-top: 20px;
+}
+
+h4 {
+  font-size: 11pt;
+  color: #1e88e5;
+  margin-top: 16px;
+}
+
+p {
+  margin: 8px 0;
+  text-align: justify;
+}
+
+strong {
+  color: #0d47a1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 9.5pt;
+  page-break-inside: avoid;
+}
+
+thead {
+  background-color: #0d47a1;
+  color: white;
+}
+
+th {
+  padding: 8px 10px;
+  text-align: left;
+  font-weight: 600;
+}
+
+td {
+  padding: 6px 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+tr:hover {
+  background-color: #e3f2fd;
+}
+
+code {
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  background-color: #f5f5f5;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-size: 9pt;
+  color: #c62828;
+}
+
+pre {
+  background-color: #263238;
+  color: #eeffff;
+  padding: 14px 18px;
+  border-radius: 6px;
+  font-size: 8.5pt;
+  line-height: 1.5;
+  overflow-x: auto;
+  page-break-inside: avoid;
+  margin: 12px 0;
+}
+
+pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+blockquote {
+  border-left: 4px solid #1976d2;
+  margin: 12px 0;
+  padding: 8px 16px;
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  font-style: italic;
+  page-break-inside: avoid;
+}
+
+ul, ol {
+  margin: 8px 0;
+  padding-left: 24px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #e0e0e0;
+  margin: 24px 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 16px auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  page-break-inside: avoid;
+}
+
+a {
+  color: #1565c0;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Cover page styling */
+h1:first-of-type + p {
+  text-align: center;
+  font-size: 12pt;
+  color: #666;
+}
+
+/* Diagram figure styling */
+.diagram-container {
+  text-align: center;
+  margin: 20px 0;
+  page-break-inside: avoid;
+}
+
+.diagram-container img {
+  max-width: 90%;
+  border: 2px solid #1976d2;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.diagram-caption {
+  font-size: 9pt;
+  color: #666;
+  font-style: italic;
+  margin-top: 6px;
+}
+
+/* TOC styling */
+nav#TOC {
+  page-break-after: always;
+}
+
+nav#TOC ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+nav#TOC > ul > li {
+  margin: 6px 0;
+  font-weight: 600;
+}
+
+nav#TOC > ul > li > ul > li {
+  font-weight: 400;
+  padding-left: 20px;
+}
